@@ -13,6 +13,7 @@ from .resampled import resampled_weights
 from .riskfactor import (allocate_from_returns, exposure_gap,
                          portfolio_exposures, risk_factor_allocation)
 from .riskparity import equal_risk_contribution, inverse_vol, risk_contributions
+from .sparse import sparse_max_sharpe
 from .robust import (delta_from_se, robust_box_weights,
                      robust_ellipsoid_weights)
 
@@ -26,4 +27,5 @@ __all__ = [
     "inverse_vol", "risk_contributions", "allocate_from_returns", "exposure_gap",
     "portfolio_exposures", "risk_factor_allocation", "attribute_constraints",
     "delta_from_se", "robust_box_weights", "robust_ellipsoid_weights",
+    "sparse_max_sharpe",
 ]

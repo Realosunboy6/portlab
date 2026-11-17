@@ -102,6 +102,21 @@ conditional coverage, not Kupiec alone.
   from the October 2026 real-data audit; the harness is reproducible
   from the anchors and conventions documented above.
 
+0.3.0 (2026-11-16) adds `optimize.sparse_max_sharpe`:
+cardinality-constrained (K-sparse) maximum-Sharpe portfolios by the
+scale-invariance MIQP reformulation, solved exactly with SCIP
+(install `portlab[sparse]`) or by a greedy forward-add plus
+one-swap heuristic when no MIP solver is present. Every result
+carries its certification status: "optimal" with gap 0, "best
+known" with the remaining MIP gap, or "heuristic" with no gap
+claimed. Its tests check the solver against brute-force subset
+enumeration on small problems and against the closed form for a
+diagonal covariance. On a 295-candidate real-data universe
+(2020-2026 daily returns) the SCIP path reproduced independently
+certified K=5 and K=8 optima exactly (Sharpe 1.4122 and 1.4332,
+gap 0), and the heuristic found the same K=5 set, labelled
+"heuristic" as it should be. No existing function changed.
+
 0.2.2 (2026-10-16) is a metadata-only patch: the one-line package
 summary was rewritten without an em dash. No code changed.
 

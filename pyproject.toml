@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "portlab"
-version = "0.2.2"
+version = "0.3.0"
 description = "Portfolio analysis toolkit: risk measurement and VaR backtesting, optimization, Monte Carlo simulation, factor models, tax-aware portfolio management, and daily risk monitoring, with a documented validation record."
 readme = "README.md"
 license = { text = "MIT" }
@@ -36,6 +36,7 @@ classifiers = [
 
 [project.optional-dependencies]
 opt = ["cvxpy>=1.4"]
+sparse = ["PySCIPOpt>=5.0"]
 data = ["yfinance>=0.2.40", "pandas-datareader>=0.10", "pyarrow>=14"]
 test = ["pytest>=7", "arch"]
 

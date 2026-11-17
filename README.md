@@ -53,7 +53,10 @@ code is in VALIDATION.md.
   regimes.
 - **Optimization:** `optimize`, `mpo`. Max-Sharpe and GMV frontiers,
   min-CVaR/CDaR, Black-Litterman, HRP, risk parity, robust weights,
-  multi-period optimization with transaction costs.
+  multi-period optimization with transaction costs, and
+  cardinality-constrained (K-sparse) maximum-Sharpe portfolios
+  whose results carry their certification status: optimal with
+  gap 0, or best known with the remaining gap stated.
 - **Simulation:** `montecarlo`, `scenarios`, `stress`. Seeded Monte
   Carlo with withdrawal rules, filtered historical simulation,
   historical-episode stress.
