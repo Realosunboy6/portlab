@@ -5,3 +5,11 @@ dist/
 build/
 .pytest_cache/
 .venv/
+
+# credential guards (added 2026-12-22)
+.env
+.env.*
+*.pem
+*.key
+.pypirc
+credentials.json
